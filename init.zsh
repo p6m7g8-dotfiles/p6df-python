@@ -79,6 +79,10 @@ p6df::modules::python::langs() {
   # versions pinned by .python-version in bid-ops-development, arkestro-kubernetes-manifests, p6m7g8 + pyproject template
   uv python install 3.10 3.11 3.11.10 3.12 3.12.12 3.13 3.14.2 3.14.5 3.15.2
 
+  # uv tools (uv tool install) use the global default: the previous minor, which compiled deps (PyO3 etc.) support
+  # projects pin the template version locally via p6df::modules::python::pyproject::pin
+  uv python pin --global 3.14
+
   p6_return_void
 }
 
