@@ -54,6 +54,7 @@ TODO: Add a short summary of this module.
 ##### p6df-python/lib/pyproject.zsh
 
 - `p6df::modules::python::pyproject::toml()`
+- `p6df::modules::python::pyproject::pin()`
 
 ##### p6df-python/lib/uv.zsh
 

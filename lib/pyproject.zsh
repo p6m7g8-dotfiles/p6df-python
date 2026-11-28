@@ -65,3 +65,23 @@ EOF
 
   p6_return_void
 }
+
+######################################################################
+#<
+#
+# Function: p6df::modules::python::pyproject::pin()
+#
+#  Writes .python-version in the current project to the template's
+#  requires-python version.
+#
+#>
+######################################################################
+p6df::modules::python::pyproject::pin() {
+
+  local ver
+  ver=$(p6df::modules::python::pyproject::toml | sed -n 's/^requires-python = "==\(.*\)"$/\1/p')
+
+  uv python pin "$ver"
+
+  p6_return_void
+}
