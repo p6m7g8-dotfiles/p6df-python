@@ -12,7 +12,7 @@ p6df::modules::python::pyproject::toml() {
 [project]
 name = "p6-template-uv"
 dynamic = ["version"]
-requires-python = "==3.14.2"
+requires-python = "==3.15.2"
 dependencies = [
   "docopt",
 ]

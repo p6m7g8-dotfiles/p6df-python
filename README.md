@@ -37,6 +37,7 @@ TODO: Add a short summary of this module.
 
 - `p6df::modules::python::deps()`
 - `p6df::modules::python::external::brews()`
+- `p6df::modules::python::langs()`
 - `p6df::modules::python::home::symlinks()`
 - `p6df::modules::python::mcp()`
 - `p6df::modules::python::path::init(_module, _dir)`
